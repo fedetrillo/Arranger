@@ -5,8 +5,7 @@ drag around: move, copy, duplicate or remove a whole section on every track at o
 idea as a snapshot and switch between versions with one click.
 
 <p>
-  <img src="docs/screenshot-dark.png" alt="Arranger, dark theme" width="420">
-  <img src="docs/screenshot-grey.png" alt="Arranger, grey theme" width="420">
+  <img src="docs/screenshot.png" alt="Arranger" width="900">
 </p>
 
 ## Features
