@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.2.0 — 2026-12-02
+
+- **Find your way in LUNA:** click a section, or pick it with ← →, and LUNA's timeline scrolls to it without moving the playhead. Double-click a section, or press Enter, to move the playhead to its start too.
+- **One word for it:** the button is now **+ Version** (it was + Snapshot, + Foto…) in every language, matching the Versions row.
+- **Delete a version you don't want:** right-click a version for Rename or Delete version. Deleting asks first, removes that version's playlists from every track and, if it was the one playing, goes to the version before it. The Original can't be deleted.
+- **Fixed:** moving, removing, duplicating or copying a section could stop with "Marker was disposed" on LUNA versions that carry the markers along with the edit. Arranger now finds each marker again and only moves the ones that are not already in place.
+- Built on the LUNA Builder SDK 3.1.2 Update 2. On a LUNA too old for it, the timeline just doesn't scroll; everything else works as before.
+
 ## 1.1.0 — 2026-11-30
 
 - **Solid colours:** the accent colour is now one flat colour, without gradients.
