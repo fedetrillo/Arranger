@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- **LUNA Builder SDK 3.1.3:** `vendor/luna.global.js` is now the 3.1.3 build (was 3.1.2). The manifest drops the unused `engines` field.
+
 ## 1.2.0 — 2026-12-02
 
 - **Find your way in LUNA:** click a section, or pick it with ← →, and LUNA's timeline scrolls to it without moving the playhead. Double-click a section, or press Enter, to move the playhead to its start too.
